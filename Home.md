@@ -1,4 +1,5 @@
 Welcome to the HP-EliteBook-840-G4 wiki!
+This is a test branch only
 
 #### Prerequisite: `Xcode` installed
  Command Line Tools (CLT) for Xcode (from `xcode-select --install` or [Developer Apple Command Line Tools](https://developer.apple.com/download/all/)
@@ -7,7 +8,9 @@ Welcome to the HP-EliteBook-840-G4 wiki!
 
 #### Clone the repository
 ```bash
-git clone https://github.com/chris1111/HP-EliteBook-840-G4.git
+
+git clone --branch Xcode-Build https://github.com/chris1111/HP-EliteBook-840-G4.git
+
 cd $HOME/HP-EliteBook-840-G4
 ```
 
