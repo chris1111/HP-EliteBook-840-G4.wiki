@@ -15,3 +15,8 @@ cd $HOME/HP-EliteBook-840-G4
 ```bash
 make
 ```
+
+
+
+### Watch Video ⬇︎
+[![Modular Image Creation](https://github.com/chris1111/HP-EliteBook-840-G4/assets/6248794/cb22e338-7fda-4ebb-addf-14dd8ebf9185)](https://youtu.be/4JnqQARxgBM)
