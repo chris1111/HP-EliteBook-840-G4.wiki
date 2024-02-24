@@ -7,7 +7,7 @@ Welcome to the HP-EliteBook-840-G4 wiki!
 ```
 git clone https://github.com/chris1111/HP-EliteBook-840-G4.git
 
-cd $HOME/HP-EliteBook-840-G4/HP\ Elitebook\ 840\ G4
+cd $HOME/HP-EliteBook-840-G4
 
-xcodebuild -project ./HP\ EliteBook\ 840\ G4.xcodeproj -alltargets -configuration Release
+make
 ```
